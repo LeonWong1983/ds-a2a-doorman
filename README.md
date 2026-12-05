@@ -112,6 +112,7 @@ Two protocol details worth knowing up front:
 | `scripts/probe-a2a.ps1` | Sends one authenticated `SendMessage` and prints the task result |
 | `docs/DESIGN.md` | Architecture, verified harness internals, and design decisions |
 | `docs/a2a-wire-spec.md` | Protocol and operating contract (payload shape, timeouts, ids, routing) |
+| `docs/ENDPOINT.md` | Deployment: where the endpoint lives, exposing a loopback-only server, failure modes |
 
 ## Troubleshooting
 
