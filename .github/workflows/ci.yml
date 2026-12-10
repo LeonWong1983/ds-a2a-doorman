@@ -20,6 +20,11 @@ jobs:
           node --check bundle/dsh-a2a-doorman/index.js
           node --check tools/decode-zstd.mjs
           node --check tools/install-a2a-relay-preset.mjs
+          node --check tools/migrate-a2a-config.mjs
+          node --check tools/test-doorman-executor.mjs
+
+      - name: Offline executor contract test
+        run: node tools/test-doorman-executor.mjs
 
       - name: Validate package metadata and patch config
         run: |

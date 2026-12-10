@@ -109,6 +109,8 @@ Two protocol details worth knowing up front:
 | `bundle/dsh-a2a-doorman/` | The plugin: `index.js` (global `doorman_relay`), `cordis.patch.yml`, `package.json` |
 | `tools/install-a2a-relay-preset.mjs` | Installs the relay preset + profile wiring |
 | `tools/decode-zstd.mjs` | Decodes multi-frame `.jsonl.zstd` session logs to plain JSONL (handy for debugging) |
+| `tools/migrate-a2a-config.mjs` | Migrates a legacy `dsh-a2a` listener config to the newer `a2a.json` runtime config |
+| `tools/test-doorman-executor.mjs` | Offline contract test for the doorman executor (no harness required) |
 | `scripts/probe-a2a.ps1` | Sends one authenticated `SendMessage` and prints the task result |
 | `docs/DESIGN.md` | Architecture, verified harness internals, and design decisions |
 | `docs/a2a-wire-spec.md` | Protocol and operating contract (payload shape, timeouts, ids, routing) |
